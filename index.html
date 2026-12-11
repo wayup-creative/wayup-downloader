@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<title>WayUp Downloader — نزّل أي فيديو</title>
+<meta name="theme-color" content="#0b0b0d">
+<meta name="description" content="الصق لينك الفيديو ونزّله بأعلى جودة من يوتيوب وتيك توك وإنستجرام وإكس وفيسبوك.">
+<link rel="icon" href="6-favicon.svg">
+<link rel="apple-touch-icon" href="5-logo.png">
+<link rel="stylesheet" href="3-styles.css">
+</head>
+<body>
+
+<header class="top">
+  <img src="5-logo.png" alt="WayUp" class="logo">
+  <h1>WayUp Downloader</h1>
+  <p>الصق لينك الفيديو، اختار الجودة، ونزّله على جهازك.</p>
+</header>
+
+<main>
+  <section class="card">
+    <label class="lbl" for="url">لينك الفيديو</label>
+    <div class="field">
+      <input id="url" type="url" dir="ltr" inputmode="url" autocomplete="off" spellcheck="false" placeholder="https://…">
+      <button id="paste" class="ghost" type="button">الصق</button>
+    </div>
+
+    <div class="quals" id="quals" role="group" aria-label="الجودة"></div>
+
+    <button id="go" class="primary" type="button">هات الفيديو</button>
+    <p id="hint" class="hint" role="status" aria-live="polite"></p>
+  </section>
+
+  <section id="result" class="card result hidden" aria-live="polite"></section>
+
+  <section class="card">
+    <h2>المنصات</h2>
+    <ul class="plist">
+      <li>يوتيوب</li>
+      <li>تيك توك</li>
+      <li>إنستجرام</li>
+      <li>إكس / تويتر</li>
+      <li>فيسبوك</li>
+      <li>ريديتب ومواقع تانية</li>
+    </ul>
+    <p class="note">يوتيوب من غير تسجيل دخول بيوصل لحد 1080p. الجودات الأعلى (4K) بتحتاج حساب على السيرفر الوسيط.</p>
+  </section>
+</main>
+
+<footer>
+  <span>WayUp Creative Cloud</span>
+  <span class="dot">•</span>
+  <span>نزّل بس الفيديوهات اللي من حقك تحمّلها</span>
+</footer>
+
+<script src="4-cobalt-client.js"></script>
+<script src="2-app.js"></script>
+</body>
+</html>
