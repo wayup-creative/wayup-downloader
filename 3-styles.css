@@ -1,0 +1,106 @@
+:root{
+  --bg:#0b0b0d;
+  --bg2:#111114;
+  --card:#16161a;
+  --line:#26262c;
+  --red:#e11d2e;
+  --red2:#ff3b4e;
+  --txt:#f5f5f7;
+  --muted:#9a9aa4;
+}
+*{box-sizing:border-box}
+html,body{margin:0;padding:0}
+body{
+  background:
+    radial-gradient(1100px 500px at 50% -180px, rgba(225,29,46,.16), transparent 70%),
+    var(--bg);
+  color:var(--txt);
+  font-family:system-ui,-apple-system,"Segoe UI",Tahoma,"Noto Kufi Arabic",Arial,sans-serif;
+  min-height:100vh;
+  display:flex;flex-direction:column;
+  -webkit-font-smoothing:antialiased;
+}
+main{width:100%;max-width:680px;margin:0 auto;padding:0 16px 40px;flex:1}
+
+.top{text-align:center;padding:34px 16px 22px}
+.logo{height:74px;width:auto;display:block;margin:0 auto 14px;filter:drop-shadow(0 6px 24px rgba(225,29,46,.22))}
+.top h1{margin:0;font-size:clamp(24px,5.4vw,34px);font-weight:800;letter-spacing:-.3px}
+.top p{margin:10px auto 0;color:var(--muted);font-size:15px;line-height:1.7;max-width:460px}
+
+.card{
+  background:linear-gradient(180deg,var(--card),var(--bg2));
+  border:1px solid var(--line);
+  border-radius:18px;
+  padding:20px;
+  margin-bottom:16px;
+  box-shadow:0 18px 40px rgba(0,0,0,.35);
+}
+.lbl{display:block;font-size:13px;color:var(--muted);margin-bottom:8px;font-weight:600}
+.field{display:flex;gap:8px}
+input[type=url]{
+  flex:1;min-width:0;background:#0e0e11;border:1px solid var(--line);color:var(--txt);
+  border-radius:12px;padding:14px 14px;font-size:15px;outline:none;transition:border-color .15s;
+}
+input[type=url]:focus{border-color:var(--red)}
+input[type=url]::placeholder{color:#5c5c66}
+
+button{font-family:inherit;cursor:pointer;border:0;border-radius:12px;font-weight:700;font-size:15px;transition:transform .08s,opacity .15s,background .15s}
+button:active{transform:scale(.985)}
+button:disabled{opacity:.55;cursor:default}
+
+.ghost{background:#1d1d22;color:var(--txt);padding:0 18px;border:1px solid var(--line)}
+.ghost:hover{background:#242429}
+
+.primary{
+  width:100%;margin-top:14px;padding:15px;color:#fff;
+  background:linear-gradient(180deg,var(--red2),var(--red));
+  box-shadow:0 10px 24px rgba(225,29,46,.28);
+}
+.primary:hover{filter:brightness(1.06)}
+
+.quals{display:flex;flex-wrap:wrap;gap:8px;margin-top:14px}
+.q{
+  background:#1a1a1f;border:1px solid var(--line);color:var(--muted);
+  padding:9px 14px;border-radius:999px;font-size:13px;font-weight:600;
+}
+.q:hover{border-color:#3a3a44;color:var(--txt)}
+.q.on{background:rgba(225,29,46,.14);border-color:var(--red);color:#fff}
+
+.hint{margin:12px 0 0;font-size:13.5px;line-height:1.7;color:var(--muted);min-height:20px}
+.hint.ok{color:#4ade80}
+.hint.err{color:#ff6b7a}
+
+.result.hidden{display:none}
+.res-head{display:flex;gap:12px;align-items:flex-start;margin-bottom:14px}
+.res-head b{display:block;font-size:15px;line-height:1.6;word-break:break-word}
+.res-head small{color:var(--muted);font-size:12.5px}
+.res-tag{
+  display:inline-block;background:rgba(225,29,46,.14);border:1px solid var(--red);
+  color:#fff;font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;margin-inline-start:6px;
+}
+.dl{
+  width:100%;padding:14px;color:#fff;
+  background:linear-gradient(180deg,var(--red2),var(--red));
+}
+.bar{height:8px;background:#202027;border-radius:999px;overflow:hidden;margin-top:12px}
+.bar.hidden{display:none}
+.bar > i{display:block;height:100%;width:0;background:linear-gradient(90deg,var(--red),#ff7583);transition:width .25s ease}
+.pct{font-size:12.5px;color:var(--muted);margin-top:6px;text-align:center}
+
+h2{font-size:15px;margin:0 0 12px;color:var(--muted);font-weight:700}
+.plist{list-style:none;display:flex;flex-wrap:wrap;gap:8px;padding:0;margin:0}
+.plist li{background:#1a1a1f;border:1px solid var(--line);color:#d6d6dd;font-size:13px;padding:7px 13px;border-radius:999px}
+.note{color:#7a7a84;font-size:12.5px;line-height:1.8;margin:14px 0 0}
+
+footer{
+  text-align:center;color:#5f5f68;font-size:12px;padding:8px 16px 26px;line-height:1.9;
+}
+footer .dot{margin:0 8px}
+
+.spin{display:inline-block;width:14px;height:14px;border:2px solid rgba(255,255,255,.35);border-top-color:#fff;border-radius:50%;animation:sp .7s linear infinite;vertical-align:-2px;margin-inline-end:8px}
+@keyframes sp{to{transform:rotate(360deg)}}
+
+@media(max-width:420px){
+  .logo{height:58px}
+  .card{padding:16px;border-radius:16px}
+}
